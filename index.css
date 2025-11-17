@@ -1,0 +1,55 @@
+/* Header */
+header {
+    padding: 1rem;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Default nav hidden in mobile */
+nav {
+    display: none;
+    flex-direction: column;
+    background: #ececec;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+/* Show nav when active */
+nav.active {
+    display: block;
+}
+
+nav a {
+    margin: 0.5rem 0;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Menu Button */
+.menu-btn {
+    font-size: 1.7rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Desktop View */
+@media (min-width: 768px) {
+    .menu-btn {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        padding: 0;
+        background: none;
+        margin-top: 0;
+    }
+
+    nav a {
+        margin: 0 1rem;
+    }
+}
